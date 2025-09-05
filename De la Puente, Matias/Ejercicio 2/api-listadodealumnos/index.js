@@ -46,7 +46,7 @@ app.post("/alumno", (req, res) => {
 });
 
 // Mostrar listado de Alumnos
-app.get("/listado", (req, res) => {
+app.get("/alumnos", (req, res) => {
     res.json(alumnos);
 });
 

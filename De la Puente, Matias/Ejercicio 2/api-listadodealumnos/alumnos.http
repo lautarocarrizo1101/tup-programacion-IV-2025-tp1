@@ -10,7 +10,7 @@ Content-Type: application/json
 }
 
 ### Mostrar Listado de Alumnos
-GET {{url}}/listado
+GET {{url}}/alumnos
 
 ### Consultar a un Alumno por su promedio y estado
 GET {{url}}/alumno/Lautaro
