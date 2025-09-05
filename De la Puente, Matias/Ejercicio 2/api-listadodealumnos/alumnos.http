@@ -1,0 +1,28 @@
+@url = http://localhost:3000
+
+### Agregar un Alumno 
+POST {{url}}/alumno
+Content-Type: application/json
+
+{
+    "nombre": "Lautaro",
+    "notas": [8, 8, 10]
+}
+
+### Mostrar Listado de Alumnos
+GET {{url}}/listado
+
+### Consultar a un Alumno por su promedio y estado
+GET {{url}}/alumno/Lautaro
+
+### Modificar un alumno
+PUT {{url}}/alumno/Lautaro
+Content-Type: application/json
+
+{
+    "nuevoNombre": "Moises",
+    "notas": [9, 9, 10]
+}
+
+### Eliminar un Alumno 
+DELETE {{url}}/alumno/Lautaro
