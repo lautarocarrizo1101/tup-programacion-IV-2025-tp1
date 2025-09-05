@@ -5,8 +5,10 @@ const port = 3000;
 
 app.use(express.json());
 
+// Arreglo interno  de calculos
 const calculos = [];
 
+// Agregar la base y altura de un rectangulo
 app.post("/calcular", (req, res) => {
     const { base, altura } = req.body;
 
@@ -29,6 +31,7 @@ app.post("/calcular", (req, res) => {
     res.json({ message: "Calculo guardado con exito", perimetro, superficie });
 });
 
+// Mostrar los resultados y si es Cuadrado o Rectangulo
 app.get("/respuestas", (req, res) => {
     const resultado = calculos.map((c) => ({
         ...c,
