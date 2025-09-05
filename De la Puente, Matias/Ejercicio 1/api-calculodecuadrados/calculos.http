@@ -1,0 +1,13 @@
+@url=http://localhost:3000
+
+### Mostrar todos los Rectangulos
+GET {{url}}/respuestas
+
+### Agregar la base y altura de un rectangulo
+POST {{url}}/rectangulos
+Content-Type: application/json
+
+{
+    "base": 5,
+    "altura": 5
+}

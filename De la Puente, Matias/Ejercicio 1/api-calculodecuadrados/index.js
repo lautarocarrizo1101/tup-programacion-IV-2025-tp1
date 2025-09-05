@@ -9,7 +9,7 @@ app.use(express.json());
 const calculos = [];
 
 // Agregar la base y altura de un rectangulo
-app.post("/calcular", (req, res) => {
+app.post("/rectangulo", (req, res) => {
     const { base, altura } = req.body;
 
     if(base <= 0 || altura <= 0){
