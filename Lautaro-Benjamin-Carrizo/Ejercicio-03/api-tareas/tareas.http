@@ -1,0 +1,13 @@
+@url = http://localhost:3000
+
+### Agregar una nueva tarea
+POST {{url}}/tarea
+Content-Type: application/json
+
+{
+    "tarea": "Cocinar",
+    "estado": "completada"
+}
+
+### Mostrar y filtrar tareas
+GET {{url}}/tareas
